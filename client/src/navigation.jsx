@@ -10,6 +10,7 @@ const NavBar = () => {
     gen8: false,
     lightning: false,
     calc: false,
+    raptor: false,
   });
 
   // Refs para detectar clics fuera
@@ -17,6 +18,8 @@ const NavBar = () => {
   const calcRef = useRef(null);
   const gen8Ref = useRef(null);
   const lightningRef = useRef(null);
+  const raptorRef = useRef(null);
+
 
   // Cierra todos los menús si haces clic fuera
   useEffect(() => {
@@ -29,9 +32,11 @@ const NavBar = () => {
         gen8Ref.current &&
         !gen8Ref.current.contains(event.target) &&
         lightningRef.current &&
-        !lightningRef.current.contains(event.target)
+        !lightningRef.current.contains(event.target) &&
+        raptorRef.current &&
+        !raptorRef.current.contains(event.target)
       ) {
-        setOpenDropdowns({ gen7: false, calc: false, gen8: false, lightning: false });
+        setOpenDropdowns({ gen7: false, calc: false, gen8: false, lightning: false, raptor: false });
       }
     };
     document.addEventListener('mousedown', handleClickOutside);
@@ -45,6 +50,7 @@ const NavBar = () => {
       calc: false,
       gen8: false,
       lightning: false,
+      raptor: false,
       [menu]: !prev[menu],
     }));
   };
@@ -61,7 +67,23 @@ const NavBar = () => {
 
           {/* ===== Menús principales ===== */}
           <div className="navbar-menu-desktop">
-            {/* Lightning */}
+            {/* Raptor */}
+            <div className="navbar-dropdown" ref={raptorRef}>
+              <button
+                className="navbar-link dropdown-button"
+                onClick={() => toggleDropdown('raptor')}
+              >
+                Raptor ▾
+              </button>
+              {openDropdowns.raptor && (
+                <div className="dropdown-menu">
+                  <Link to="/raptor/driver" className="dropdown-item" onClick={() => toggleDropdown('raptor')}>Raptor Driver</Link>
+                  <Link to="/raptor/fairway" className="dropdown-item" onClick={() => toggleDropdown('raptor')}>Raptor Fairway</Link>
+                  <Link to="/raptor/hybrid" className="dropdown-item" onClick={() => toggleDropdown('raptor')}>Raptor Hybrid</Link>
+                </div>
+              )}
+            </div>
+            {/* Lightning 
             <div className="navbar-dropdown" ref={lightningRef}>
               <button
                 className="navbar-link dropdown-button"
@@ -77,7 +99,7 @@ const NavBar = () => {
                   <Link to="/lightning/hybrid" className="dropdown-item" onClick={() => toggleDropdown('lightning')}>Lightning Hybrid</Link>
                 </div>
               )}
-            </div>
+            </div>*/}
             {/* GEN 8 */}
             <div className="navbar-dropdown" ref={gen8Ref}>
               <button
@@ -111,6 +133,10 @@ const NavBar = () => {
                   <Link to="/secretweapon" className="dropdown-item" onClick={() => toggleDropdown('gen7')}>Secret Weapon</Link>
                   <Link to="/fairway" className="dropdown-item" onClick={() => toggleDropdown('gen7')}>Fairway</Link>
                   <Link to="/hybrid" className="dropdown-item" onClick={() => toggleDropdown('gen7')}>Hybrid</Link>
+                  <Link to="/lightning/driver" className="dropdown-item" onClick={() => toggleDropdown('lightning')}>Lightning Driver</Link>
+                  <Link to="/lightning/maxlite" className="dropdown-item" onClick={() => toggleDropdown('lightning')}>Lightning Max Lite</Link>
+                  <Link to="/lightning/fairway" className="dropdown-item" onClick={() => toggleDropdown('lightning')}>Lightning Fairway</Link>
+                  <Link to="/lightning/hybrid" className="dropdown-item" onClick={() => toggleDropdown('lightning')}>Lightning Hybrid</Link>
                 </div>
               )}
             </div>

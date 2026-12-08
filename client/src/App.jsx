@@ -13,6 +13,9 @@ import FairwaySwingG8 from "./G8Fairway";
 import HybridSwingG8 from "./G8Hybrid";
 import WedgeSwing from "./Wedge";
 import DrivingIronSwing from "./DrivingIron";
+import RaptorDriver from "./RaptorDriver";
+import RaptorFairway from "./RaptorFairway";
+import RaptorHybrid from "./RaptorHybrid";
 
 function App() {
   return (
@@ -36,6 +39,9 @@ function App() {
           <Route path="lightning/fairway" element={<FairwaySwingG8 />} />
           <Route path="lightning/hybrid" element={<HybridSwingG8 />} />
           <Route path="gen8/drivingiron" element={<DrivingIronSwing />} />
+          <Route path="raptor/driver" element={<RaptorDriver />} />
+          <Route path="raptor/fairway" element={<RaptorFairway />} />
+          <Route path="raptor/hybrid" element={<RaptorHybrid />} />
           </Route>
       </Routes>
     </BrowserRouter>

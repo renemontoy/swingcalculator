@@ -200,7 +200,9 @@ export default function MaxLiteG8() {
     "Standard": 0,
     "+1": -0.3,
     "+2": -0.7,
-    "+3": -1
+    "+3": -1,
+    "+4": -1.3,
+    "+5": -1.7,
     //"+1 Bottom Hand": 0,
     //"+2 Bottom Hand": 0,
     //"+3 Bottom Hand": -0.5,

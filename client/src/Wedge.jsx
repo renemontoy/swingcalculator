@@ -140,12 +140,26 @@ const gripList = {
   "Winn Wrap Oversize": 0
 };
 
-const wrapList = {
-  "Standard": 0,
-  "+1": -0.3,
-  "+2": -0.7,
-  "+3": -1
-};
+  const wrapList = {
+    "Standard": 0,
+    "+1": -0.3,
+    "+2": -0.7,
+    "+3": -1,
+    "+4": -1.3,
+    "+5": -1.7,
+    //"+1 Bottom Hand": 0,
+    //"+2 Bottom Hand": 0,
+    //"+3 Bottom Hand": -0.5,
+    //"+1 Top Hand": 0,
+    //"+2 Top Hand": 0,
+    //"+3 Top Hand": -0.5,
+    //"+2 Bottom Hand, +1 Top Hand": -0.5,
+    //"+3 Bottom Hand, +1 Top Hand": -1,
+    //"+3 Bottom Hand, +2 Top Hand": -1,
+    //"+2 Top Hand, +1 Bottom Hand": -0.5,
+    //"+3 Top Hand, +1 Bottom Hand": -1,
+    //"+3 Top Hand, +2 Bottom Hand": -1
+  };
 
 // Allowed adjustments depend on the selected head model.
 // Keep these values aligned with the current WedgeSwing implementation.

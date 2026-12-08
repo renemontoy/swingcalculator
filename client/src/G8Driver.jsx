@@ -126,10 +126,10 @@ export default function DriverSwingG8() {
     "Lightning Tour":0,
     "Lightning Tour Mid": 0,
     "Lightning Max 10K": 0,
-    "Raptor X10K+": 0,
-    "Raptor XLite": 0,
-    "Raptor XLR": 0,
-    "Raptor XLS": 0,
+    //"Raptor X10K+": 0,
+    //"Raptor XLite": 0,
+    //"Raptor XLR": 0,
+    //"Raptor XLS": 0,
   };
 
   const lengthList = {
@@ -206,7 +206,9 @@ export default function DriverSwingG8() {
     "Standard": 0,
     "+1": -0.3,
     "+2": -0.7,
-    "+3": -1
+    "+3": -1,
+    "+4": -1.3,
+    "+5": -1.7,
     //"+1 Bottom Hand": 0,
     //"+2 Bottom Hand": 0,
     //"+3 Bottom Hand": -0.5,
@@ -220,7 +222,6 @@ export default function DriverSwingG8() {
     //"+3 Top Hand, +1 Bottom Hand": -1,
     //"+3 Top Hand, +2 Bottom Hand": -1
   };
-
   const toeOptions = {
     "Lightning Tour": {
       "7.5g": 0,
